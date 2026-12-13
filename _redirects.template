@@ -1,0 +1,3 @@
+# After deploying the Node backend to Render, replace BACKEND-NAME with its real hostname,
+# then rename this file to _redirects and redeploy the site to Netlify:
+/api/* https://BACKEND-NAME.onrender.com/api/:splat 200
